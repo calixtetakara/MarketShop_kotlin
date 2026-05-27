@@ -52,9 +52,9 @@ Les choix technologiques ont été guidés par les standards de l'industrie (202
 
 ## Galerie d'Interface
 
-| Catalogue Produits | Détail et Quantité | Panier et Historique |
-| :---: | :---: | :---: |
-| <img src="screenshots/capture1.png" width="260" alt="Catalogue"> | <img src="screenshots/capture2.png" width="260" alt="Détail"> | <img src="screenshots/capture3.png" width="260" alt="Panier"> |
+| Catalogue Produits | Panier d'Achat | Détails Produit | Historique |
+| :---: | :---: | :---: | :---: |
+| <img src="screenshots/capture1.png" width="200" alt="Catalogue"> | <img src="screenshots/capture2.png" width="200" alt="Panier"> | <img src="screenshots/capture3.png" width="200" alt="Détails"> | <img src="screenshots/capture4.png" width="200" alt="Historique"> |
 
 ---
 
